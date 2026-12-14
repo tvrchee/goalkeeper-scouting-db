@@ -29,8 +29,6 @@ The schema favors reads, since most of the work is analysis. The redundancy anal
 </p>
 
 ### 3. Logical Relational Schema
-The image does not show yet the four columns added later to `Performance` (`shots_on_target_faced`, `crosses_faced`, `def_actions_outside_box`, `launch_perc`). `sql/01_schema.sql` is the reference.
-
 <p align="center">
   <img src="docs/logical_schema.png" alt="Logical Relational Schema" width="800">
 </p>
